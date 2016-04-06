@@ -2,7 +2,7 @@
 
 In this Wiki you will find all necessary documentation for compiling, editing, connecting hardware, and downloading firmware to your board.
 
-# GRBL for STM32 - NUCLEO
+### GRBL for STM32 - NUCLEO
 
 This repo represents the version of GRBL for [STM32F411RET6][MCU_LINK] MCU. This MCU is located on the [STM NUCLEO][BOARD_LINK] board, picture 1.1. This project can be used with standard GRBL shield like [Arduino CNC Shield][ARDUINO_SHIELD_LINK] or three STM shields [
 X-NUCLEO-IHM01A1][STM_SHIELD_LINK], for stepper motors. With minor modifications [COREXY][COREXY_LINK] configuration is also supported.
